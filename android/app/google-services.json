@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "465920493159",
+    "project_id": "clean-8057d",
+    "storage_bucket": "clean-8057d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465920493159:android:a0453f04a91cd91904b6c2",
+        "android_client_info": {
+          "package_name": "com.example.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjxrisGq-TK__E36nSUDlyBursGOEHj-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
